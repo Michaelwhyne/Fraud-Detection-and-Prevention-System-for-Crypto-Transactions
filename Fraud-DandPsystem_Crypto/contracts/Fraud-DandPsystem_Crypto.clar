@@ -358,7 +358,6 @@
     total-flagged-amount: (var-get total-flagged-amount)
   }
 )
-
 ;; Calculate current risk assessment for an address
 (define-read-only (assess-current-risk (address principal))
   (let (
