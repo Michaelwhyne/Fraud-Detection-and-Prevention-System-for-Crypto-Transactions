@@ -161,7 +161,6 @@
     )
   ))
 )
-
 ;; Main fraud detection function
 (define-public (validate-transaction (sender principal) (recipient principal) (amount uint))
   (let (
