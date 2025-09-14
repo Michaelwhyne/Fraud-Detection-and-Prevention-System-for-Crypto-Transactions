@@ -220,7 +220,6 @@
     )
   ))
 )
-
 ;; Update velocity tracking
 (define-private (update-velocity-tracking (address principal) (amount uint) (timestamp uint))
   (let (
