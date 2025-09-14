@@ -240,7 +240,6 @@
     }
   ))
 )
-
 ;; Update user profile after transaction
 (define-private (update-user-profile-after-transaction (address principal) (amount uint) (risk-score uint))
   (let (
