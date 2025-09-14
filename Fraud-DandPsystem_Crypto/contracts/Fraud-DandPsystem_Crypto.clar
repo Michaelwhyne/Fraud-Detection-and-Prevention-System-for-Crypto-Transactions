@@ -136,7 +136,6 @@
   ))
 
 ;; Public functions
-
 ;; Initialize user profile
 (define-public (create-user-profile (address principal))
   (let (
